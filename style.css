@@ -1,0 +1,9 @@
+img {
+    width: 300px;
+}
+body {
+    text-align: center;
+    font-family: "Special Elite", system-ui;
+    background: azure;
+    color: purple;
+}
