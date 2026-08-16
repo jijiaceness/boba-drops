@@ -1,9 +1,126 @@
 img {
-    width: 300px;
+    height: auto;
+    max-width: 100%;
 }
+#top_cb {
+    width: 30%;
+    align-self: left;
+    position: absolute;
+    right: 0;
+    top: 10px;
+    opacity: 0.6;
+}
+#bottom_cb {
+    position: absolute;
+    align-self: left;
+    left: 0;
+    width: 30%;
+    top: 65%;
+    transform: scaleX(-1);
+    opacity: 0.7;
+}
+.circle_img {
+    clip-path: circle();
+}
+#github_logo {
+    display: block;
+    clip-path: circle();
+    width: 100px;
+    height: auto;
+    align-self: center;
+    margin-left: 50px;
+    margin-top: 15px;
+}
+#bg {
+    background:rgb(44, 77, 44);
+}
+
 body {
     text-align: center;
     font-family: "Special Elite", system-ui;
-    background: azure;
-    color: purple;
+    background: rgb(255, 215, 238);
+    color:darkslategray;
+    margin: 0;
+}
+
+h2 {
+    text-align: left;
+    margin-left: 5%;
+}
+h3 {
+    text-align: left;
+}
+
+p {
+    font-family: "Special Elite", system-ui;
+}
+
+hr {
+    display: block;
+    width: 90%;
+    height: 2px;
+    border: 0;
+    border-top: 2px solid rgb(169, 184, 184);
+    margin: 1em auto;
+    padding: 0;
+}
+.text {
+    text-align: left;
+    margin: 5%;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-left: 0 auto;
+    min-width: 0;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+}
+.hobby {
+    width: 10%;
+    height: 200px;
+    margin-left: 10%;
+    margin-right: 10%;
+    justify-content: space-around;
+    align-items: center;
+}
+.horizontal_cont {
+    display: flex;
+    margin-right: 0;
+    justify-content: space-between;
+}
+.box {
+    flex-wrap: wrap;
+    width: 100%;
+    height: 150px;
+    text-align: left;
+    padding: 5px;
+    color: white;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+#box1 {
+    background-color:rgb(13, 29, 13);
+    height: 60px;
+    flex-direction: column;
+    text-align: top;
+    justify-content: space-around;
+    vertical-align: top;
+    color: rgb(255, 215, 238);
+}
+#box2 {
+    background-color:rgb(44, 77, 44);
+    height: 130px;
+    text-align: center;
 }
